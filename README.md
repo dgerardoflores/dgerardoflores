@@ -32,6 +32,16 @@ I'm currently focused on web development, mobile applications, and cloud computi
 | **Design & UX** | UX projects, Developer experience (Dev UX), Adobe Photoshop, XD, InDesign, After Effects, Lightroom, Illustrator |
 | **Game Development** | Unity, C# |
 
+## Selected Projects
+
+| Project | Focus |
+| :--- | :--- |
+| [Torogoz](https://github.com/dgerardoflores/torogoz) | JavaScript and TypeScript utilities for El Salvador |
+| [Secured Storage](https://github.com/dgerardoflores/secured-storage) | Encrypted browser storage and vaults |
+| [Storagera](https://github.com/dgerardoflores/storagera) | Browser and Node.js storage utilities |
+| [Browser Migration Lab](https://github.com/dgerardoflores/browser-migration-lab) | IndexedDB migration testing |
+| [VintageCam](https://github.com/dgerardoflores/vintage-cam) | Native iOS and Android camera and photo editing |
+
 ## Additional Skills
 
 - Contributor documentation
