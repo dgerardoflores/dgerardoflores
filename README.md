@@ -1,33 +1,58 @@
+<div align="center">
+
 # Hey there 👋
 
-Welcome to my README! If you're reading this, I'm guessing you're hear to learn a bit about me. So let's go!
+Welcome to my GitHub profile! Here's a little about me and what I do.
 
-### About Me
+</div>
 
-I am a lifelong programmer who loves to dive into new projects and ideas, and constantly advance both the developer and user experience. This drives me forward, either in my daily work on my company's product, improving the state of our internal tools and platform, or contributing a broad matrix for projects.
+---
 
-### Currently Working On
+## About Me
 
-Right now my great focus is on web technologies, mobile devices and cloud computing, applying my knowledge to improve business processes, creating useful tools and community projects.
+I'm a lifelong programmer who enjoys exploring new projects and ideas.
+I'm passionate about improving both developer and user experiences.
 
-### Looking for Help?
+In my daily work, I focus on developing my company's product, improving internal tools and platforms, and contributing to a wide range of projects.
 
-Most of my contributions go to tools that everyone can use, but if you need my help for a project, what technologies can I help you with?
+## Current Focus
 
-#### Technologies
-* Web (HTML, CSS, JavaScript, TypeScript) (VueJS, React, JavaScript Vainilla) (Bootstrap, Materialize, Vuetify, Tailwind, etc) (Sass, Less) 👨‍💻
-* Backend (NodeJS with ExpressJS, PHP with Laravel, Slim Framework, CodeIgniter, Kumbia PHP, Python with DJango and Flask) 💻
-* Mobile (Android Native with Kotlin and Flutter with Dart, iOS native with Swift, React Native, Ionic, Vue native) 📱
-* Cloud (Google Cloud Console and Amazon Web Services) ☁️
-* CI / CD
-* Proyecto UX 
-* Dev UX 🧍
-* Contributor documentation 📖
-* Scrum methodology
-* Videogames (Unity with C#) 🎮
-* Kubernetes and Kubernetes
-* Using Photoshop, Adobe XD, InDesign, After Effects, Lightroom, and Illustrator
-* Management of Windows, Linux, iOS and Android systems (Included virtualization)
-* Photography buff 📷
+I'm currently focused on web development, mobile applications, and cloud computing. I enjoy applying these technologies to improve business processes, build useful tools, and contribute to community projects.
 
-**Thank you for reading! 🙋‍♂**
+---
+
+## Tech Stack
+
+| Area | Technologies |
+|:-----|:-------------|
+| **Web** | HTML, CSS, JavaScript, TypeScript, Vue.js, React, Vanilla JavaScript, Bootstrap, Materialize, Vuetify, Tailwind CSS, Sass, Less |
+| **Backend** | Node.js, Express.js, PHP, Laravel, Slim Framework, CodeIgniter, KumbiaPHP, Python, Django, Flask |
+| **Mobile** | Kotlin, Swift, Flutter, Dart, React Native, Ionic, Vue Native |
+| **Cloud & DevOps** | Google Cloud Console, Amazon Web Services (AWS), Kubernetes, CI/CD |
+| **Design & UX** | UX projects, Developer experience (Dev UX), Adobe Photoshop, XD, InDesign, After Effects, Lightroom, Illustrator |
+| **Game Development** | Unity, C# |
+
+## Additional Skills
+
+- Contributor documentation
+- Scrum methodology
+- System administration: Windows, Linux, iOS, and Android
+- Virtualization
+
+---
+
+## How I Can Help
+
+I mostly contribute to tools that everyone can use. If you're working on a project and need support, here's where I can help.
+
+## Beyond Coding
+
+I'm also a photography enthusiast.
+
+---
+
+<div align="center">
+
+**Thanks for visiting my profile!**
+
+</div>
