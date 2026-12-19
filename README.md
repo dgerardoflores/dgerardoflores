@@ -1,69 +1,47 @@
-<div align="center">
-
 # Gerardo Flores
 
-**Full-stack developer · Web, mobile & cloud**
+**Desarrollador full-stack · Full-stack developer**
 
-</div>
+[Español](#español) · [English](#english)
 
----
+## Español
 
-## About Me
+Desarrollo aplicaciones web y móviles, herramientas para desarrolladores y sistemas de almacenamiento. Me interesa convertir problemas técnicos en productos mantenibles, con documentación clara y atención a la experiencia de uso.
 
-I'm a lifelong programmer who enjoys exploring new projects and ideas.
-I'm passionate about improving both developer and user experiences.
+### Proyectos destacados
 
-In my daily work, I focus on developing my company's product, improving internal tools and platforms, and contributing to a wide range of projects.
+| Proyecto | Descripción |
+| --- | --- |
+| [FetchRelay](https://github.com/dgerardoflores/fetchrelay) | Cliente nativo para probar APIs HTTP y WebSocket, construido con Rust e Iced. Incluye colecciones, scripts y almacenamiento local. Es una bifurcación de rustman. |
+| [Secured Storage](https://github.com/dgerardoflores/secured-storage) | Biblioteca de almacenamiento cifrado para navegadores con Web Crypto, bóvedas y adaptadores para distintos frameworks. |
+| [VintageCam](https://github.com/dgerardoflores/vintage-cam) | Cámara y editor de fotos nativos para iOS y Android, con procesamiento de imágenes en el dispositivo. |
+| [Torogoz](https://github.com/dgerardoflores/torogoz) | Utilidades de JavaScript y TypeScript para validar documentos y consultar datos regionales de El Salvador. |
 
-## Current Focus
+### Áreas de trabajo
 
-I'm currently focused on web development, mobile applications, and cloud computing. I enjoy applying these technologies to improve business processes, build useful tools, and contribute to community projects.
+- **Web y backend:** TypeScript, JavaScript, React, Vue, Node.js, PHP y Laravel.
+- **Móvil y sistemas:** Swift, Kotlin, Flutter, Dart y Rust.
+- **Infraestructura:** Google Cloud, AWS, Kubernetes y CI/CD.
 
----
+También mantengo [Storagera](https://github.com/dgerardoflores/storagera), para almacenamiento en navegadores y Node.js, y [Browser Migration Lab](https://github.com/dgerardoflores/browser-migration-lab), para probar migraciones de IndexedDB.
 
-## Tech Stack
+## English
 
-| Area | Technologies |
-|:-----|:-------------|
-| **Web** | HTML, CSS, JavaScript, TypeScript, Vue.js, React, Vanilla JavaScript, Bootstrap, Materialize, Vuetify, Tailwind CSS, Sass, Less |
-| **Backend** | Node.js, Express.js, PHP, Laravel, Slim Framework, CodeIgniter, KumbiaPHP, Python, Django, Flask |
-| **Mobile** | Kotlin, Swift, Flutter, Dart, React Native, Ionic, Vue Native |
-| **Cloud & DevOps** | Google Cloud Console, Amazon Web Services (AWS), Kubernetes, CI/CD |
-| **Design & UX** | UX projects, Developer experience (Dev UX), Adobe Photoshop, XD, InDesign, After Effects, Lightroom, Illustrator |
-| **Game Development** | Unity, C# |
+I build web and mobile applications, developer tools, and storage systems. I focus on maintainable products, clear documentation, and practical user experiences.
 
-## Selected Projects
+### Selected projects
 
-| Project | Focus |
-| :--- | :--- |
-| [Torogoz](https://github.com/dgerardoflores/torogoz) | JavaScript and TypeScript utilities for El Salvador |
-| [Secured Storage](https://github.com/dgerardoflores/secured-storage) | Encrypted browser storage and vaults |
-| [Storagera](https://github.com/dgerardoflores/storagera) | Browser and Node.js storage utilities |
-| [Browser Migration Lab](https://github.com/dgerardoflores/browser-migration-lab) | IndexedDB migration testing |
-| [VintageCam](https://github.com/dgerardoflores/vintage-cam) | Native iOS and Android camera and photo editing |
-| [FetchRelay](https://github.com/dgerardoflores/fetchrelay) | Native Rust API client; fork of rustman |
+| Project | Description |
+| --- | --- |
+| [FetchRelay](https://github.com/dgerardoflores/fetchrelay) | A native HTTP and WebSocket API testing client built with Rust and Iced. It includes collections, scripting, and local storage. Forked from rustman. |
+| [Secured Storage](https://github.com/dgerardoflores/secured-storage) | An encrypted browser storage library built on Web Crypto, with vaults and framework adapters. |
+| [VintageCam](https://github.com/dgerardoflores/vintage-cam) | A native camera and photo editor for iOS and Android, with on-device image processing. |
+| [Torogoz](https://github.com/dgerardoflores/torogoz) | JavaScript and TypeScript utilities for document validation and regional data in El Salvador. |
 
-## Additional Skills
+### Areas of work
 
-- Contributor documentation
-- Scrum methodology
-- System administration: Windows, Linux, iOS, and Android
-- Virtualization
+- **Web and backend:** TypeScript, JavaScript, React, Vue, Node.js, PHP, and Laravel.
+- **Mobile and systems:** Swift, Kotlin, Flutter, Dart, and Rust.
+- **Infrastructure:** Google Cloud, AWS, Kubernetes, and CI/CD.
 
----
-
-## How I Can Help
-
-I mostly contribute to tools that everyone can use. If you're working on a project and need support, here's where I can help.
-
-## Beyond Coding
-
-I'm also a photography enthusiast.
-
----
-
-<div align="center">
-
-**Thanks for visiting my profile!**
-
-</div>
+Additional projects include [Storagera](https://github.com/dgerardoflores/storagera) for browser and Node.js storage, and [Browser Migration Lab](https://github.com/dgerardoflores/browser-migration-lab) for IndexedDB migration testing.
