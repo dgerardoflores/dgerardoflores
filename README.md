@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#español">🇸🇻 Español</a> · <a href="#english">🇬🇧 English</a>
+  <a href="#español">Español</a> · <a href="#english">English</a>
 </p>
 
 ---
@@ -12,7 +12,7 @@
 
 Desarrollo aplicaciones web y móviles, herramientas para desarrolladores y sistemas de almacenamiento. Me interesa crear productos mantenibles, con documentación clara y atención a la experiencia de uso.
 
-### ◈ Proyectos destacados
+### Proyectos destacados
 
 | Proyecto | Enfoque |
 | --- | --- |
@@ -21,7 +21,7 @@ Desarrollo aplicaciones web y móviles, herramientas para desarrolladores y sist
 | **[VintageCam](https://github.com/dgerardoflores/vintage-cam)** | Cámara y editor de fotos nativos para iOS y Android, con procesamiento de imágenes en el dispositivo. |
 | **[Torogoz](https://github.com/dgerardoflores/torogoz)** | Utilidades de JavaScript y TypeScript para validar documentos y consultar datos regionales de El Salvador. |
 
-### ◇ Áreas de trabajo
+### Áreas de trabajo
 
 - **Web y backend** · `TypeScript` `JavaScript` `React` `Vue` `Node.js` `PHP` `Laravel`
 - **Móvil y sistemas** · `Swift` `Kotlin` `Flutter` `Dart` `Rust`
@@ -35,7 +35,7 @@ También mantengo [Storagera](https://github.com/dgerardoflores/storagera), para
 
 I build web and mobile applications, developer tools, and storage systems. I focus on maintainable products, clear documentation, and practical user experiences.
 
-### ◈ Selected projects
+### Selected projects
 
 | Project | Focus |
 | --- | --- |
@@ -44,7 +44,7 @@ I build web and mobile applications, developer tools, and storage systems. I foc
 | **[VintageCam](https://github.com/dgerardoflores/vintage-cam)** | A native camera and photo editor for iOS and Android, with on-device image processing. |
 | **[Torogoz](https://github.com/dgerardoflores/torogoz)** | JavaScript and TypeScript utilities for document validation and regional data in El Salvador. |
 
-### ◇ Areas of work
+### Areas of work
 
 - **Web and backend** · `TypeScript` `JavaScript` `React` `Vue` `Node.js` `PHP` `Laravel`
 - **Mobile and systems** · `Swift` `Kotlin` `Flutter` `Dart` `Rust`
