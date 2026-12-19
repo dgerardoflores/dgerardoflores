@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">Gerardo Flores — Full-stack developer</title>
+  <desc id="desc">A dark blue geometric banner with a layered technical illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b30"/><stop offset="1" stop-color="#183c4c"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#80e4d1"/><stop offset="1" stop-color="#5b9dd9"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#b6e3ee" stroke-opacity=".09" stroke-width="1"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".6" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <mask id="gridFade"><rect width="1000" height="260" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1000" height="260" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="260" rx="14" fill="url(#grid)" mask="url(#gridFade)"/>
+  <path d="M48 50h36" stroke="#80e4d1" stroke-width="3" stroke-linecap="round"/>
+  <text x="48" y="113" fill="#f3f7fb" font-family="Arial,Helvetica,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5">Gerardo Flores</text>
+  <text x="50" y="152" fill="#c3d5e4" font-family="Arial,Helvetica,sans-serif" font-size="20">Full-stack developer</text>
+  <text x="50" y="190" fill="#83ddce" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="2">WEB  /  MOBILE  /  SYSTEMS</text>
+  <g transform="translate(777 130)" fill="none" stroke="url(#line)" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M0-105 132-44 132 44 0 105-132 44-132-44Z" opacity=".25"/>
+    <path d="M0-88 110-38 110 38 0 88-110 38-110-38Z" opacity=".45"/>
+    <path d="M0-70 88-31 0 9-88-31Z M-88-31v62L0 70l88-39v-62 M0 9v61"/>
+    <path d="M0-52 65-23 0 6-65-23Z M-65-23v43L0 49l65-29v-43 M0 6v43" opacity=".65"/>
+    <path d="M-132-44-88-31M132-44 88-31M0-105v35M0 105V70M-132 44l44-13M132 44 88 31" opacity=".5"/>
+  </g>
+  <g fill="#93eddd"><circle cx="777" cy="25" r="3"/><circle cx="909" cy="86" r="3"/><circle cx="645" cy="174" r="3"/></g>
+</svg>
